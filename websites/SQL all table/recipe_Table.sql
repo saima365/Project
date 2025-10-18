@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS core_recipes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    production_id INT,
+    product_id INT,
+    quantity INT,
+    price DECIMAL(10,2),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+)
+

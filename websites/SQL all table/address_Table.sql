@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS core_addresses(
+id INT PRIMARY KEY AUTO_INCREMENT,
+customer_id INT 
+
+)

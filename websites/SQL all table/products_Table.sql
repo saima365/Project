@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS core_products(
+id INT PRIMARY KEY AUTO_INCREMENT,
+name varchar(50),
+category_id INT,
+uom_id INT,
+description TEXT,
+price DECIMAL(10,2),
+purchase_price DECIMAL(10,2),
+image varchar (255),
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+is_raw BOOLEAN
+
+)

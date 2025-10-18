@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS core_uom (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50)
+);
+
+
